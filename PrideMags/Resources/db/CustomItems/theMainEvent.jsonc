@@ -21,10 +21,10 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "addtoTraders": false,
+    "addtoTraders": true,
     "traders": {
       "PEACEKEEPER": {
-        "6a0e50e82fe7807ee78dd1bf": {
+        "6a1db65734a9c63a09810ec2": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
@@ -85,10 +85,10 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "addtoTraders": false,
+    "addtoTraders": true,
     "traders": {
       "PEACEKEEPER": {
-        "6a0e51c69d4167418f8dd1c0": {
+        "6a1db659c2d66f353f810ec3": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
@@ -149,10 +149,10 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "addtoTraders": false,
+    "addtoTraders": true,
     "traders": {
       "PEACEKEEPER": {
-        "6a0e51e9beca9836c78dd1c2": {
+        "6a1db65cc28f8eadb9810ec4": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
@@ -213,10 +213,10 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "addtoTraders": false,
+    "addtoTraders": true,
     "traders": {
       "PEACEKEEPER": {
-        "6a0e51e9beca9836c78dd1c2": {
+        "6a1db65e3815eb051c810ec5": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
@@ -277,10 +277,10 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "addtoTraders": false,
+    "addtoTraders": true,
     "traders": {
       "PEACEKEEPER": {
-        "6a0e51e9beca9836c78dd1c2": {
+        "6a1db660b4d51aa939810ec6": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
@@ -341,10 +341,10 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "addtoTraders": false,
+    "addtoTraders": true,
     "traders": {
       "PEACEKEEPER": {
-        "6a0e51e9beca9836c78dd1c2": {
+        "6a1db66258202692b9810ec7": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
@@ -405,10 +405,10 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "addtoTraders": false,
+    "addtoTraders": true,
     "traders": {
       "PEACEKEEPER": {
-        "6a0e51e9beca9836c78dd1c2": {
+        "6a1db66310eb853b26810ec8": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
@@ -469,10 +469,10 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "addtoTraders": false,
+    "addtoTraders": true,
     "traders": {
       "PEACEKEEPER": {
-        "6a0e51e9beca9836c78dd1c2": {
+        "6a1db665fc101bb691810ec9": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
@@ -533,10 +533,10 @@
     "modSlot": [
       "mod_magazine"
     ],
-    "addtoTraders": false,
+    "addtoTraders": true,
     "traders": {
       "PEACEKEEPER": {
-        "6a0e51e9beca9836c78dd1c2": {
+        "6a1db66688b220adf1810eca": {
           "barterSettings": {
             "loyalLevel": 3,
             "unlimitedCount": true,
