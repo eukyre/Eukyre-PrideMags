@@ -1,0 +1,2946 @@
+{
+  "69537b77189ba5c1d5e64f4b": {
+    "itemTplToClone": "5c0e746986f7741453628fe5",
+    "parentId": "5448e5284bdc2dcb718b4567",
+    "handbookParentId": "5b5f6f8786f77447ed563642",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Bodywear/armoredRigs/rig_6b46_emr.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Weight": 1.85,
+      "Height": 3,
+      "Width": 4,
+      "mousePenalty": -1,
+      "speedPenaltyPercent": -1.25,
+      "weaponErgonomicPenalty": 0,
+      "RigLayoutName": "6B46_base",
+      "Grids": [
+        {
+          "_id": "38b567d3bf7f02ab701d2f45",
+          "_name": "GridView (1)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "492a4f418bd3c3a6b4d8399e",
+          "_name": "GridView (2)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "063b848c5ad9b1d151499e44",
+          "_name": "GridView (3)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "095a5aba714eddbe67e9e8f8",
+          "_name": "GridView (4)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "2f42cec054531563703510ec",
+          "_name": "GridView (5)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "d3f260ffd7b2bcd6a7fcb142",
+          "_name": "GridView (6)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "37b1a4b980e312da2fa46404",
+          "_name": "GridView (7)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "443da0f3d5e7cca3612ec808",
+          "_name": "GridView (8)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "52530e88046ced6692a98d42",
+          "_name": "GridView (9)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "00a66575a5cc31dcbe1725d7",
+          "_name": "GridView (10)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "022264c42dd645eaf763800e",
+          "_name": "GridView (11)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "6ee4dec44b068c3debf2e63e",
+          "_name": "GridView (12)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "0e57f3799d89b01d2802ffdb",
+          "_name": "GridView (13)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "eeba016ee5e07b3581ff83b9",
+          "_name": "GridView (14)",
+          "_parent": "69537b77189ba5c1d5e64f4b",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "69537c1614efd12fa8e64f4c",
+          "_mergeSlotWithChildren": true,
+          "_name": "Front_plate",
+          "_parent": "5c0e746986f7741453628fe5",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38"
+                ],
+                "Plate": "64afc71497cf3a403c01ff38",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "69537c18c8f0a6f406e64f4d",
+          "_mergeSlotWithChildren": true,
+          "_name": "Back_plate",
+          "_parent": "5c0e746986f7741453628fe5",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38"
+                ],
+                "Plate": "64afc71497cf3a403c01ff38",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "6B46 plate carrier (EMR)",
+        "shortName": "6B46",
+        "description": "A modular plate carrier and chest rig system combining lightweight profile with extensive MOLLE webbing for gear attachment. Designed to accept front and rear ballistic plates or be used as a rig without plates, the 6B46 strikes a balance between mobility and protection for airborne and light infantry roles in versatile engagements. EMR version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "traders": {},
+    "fleaPriceRoubles": 22059,
+    "handbookPriceRoubles": 3068,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 50
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_changeWeaponName": false,
+        "_encyclopedia": "69537b77189ba5c1d5e64f4b",
+        "_id": "69537c39d4d693fe5ee64f4e",
+        "_items": [
+          {
+            "_id": "69537c3faf493a98ece64f4f",
+            "_tpl": "69537b77189ba5c1d5e64f4b",
+            "upd": {
+              "Repairable": {
+                "MaxDurability": 100,
+                "Durability": 100
+              }
+            }
+          },
+          {
+            "_id": "69537c4e11469cb546e64f51",
+            "_tpl": "64afc71497cf3a403c01ff38",
+            "slotId": "Front_plate",
+            "parentId": "69537c3faf493a98ece64f4f"
+          },
+          {
+            "_id": "69537c4e67c348ba35e64f50",
+            "_tpl": "64afc71497cf3a403c01ff38",
+            "slotId": "Back_plate",
+            "parentId": "69537c3faf493a98ece64f4f"
+          }
+        ],
+        "_name": "6B46 EMR Stock Preset",
+        "_parent": "69537c3faf493a98ece64f4f",
+        "_type": "Preset"
+      }
+    ]
+  },
+  "695751925e767177d0975afe": {
+    "itemTplToClone": "609e8540d5c319764c2bc2e9",
+    "parentId": "5448e5284bdc2dcb718b4567",
+    "handbookParentId": "5b5f6f8786f77447ed563642",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Bodywear/armoredRigs/NFM_THOR/rig_nfm_thor_od.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "BackgroundColor": "default",
+      "Weight": 1.67,
+      "Height": 3,
+      "Width": 3,
+      "mousePenalty": -1,
+      "speedPenaltyPercent": -2,
+      "weaponErgonomicPenalty": -1,
+      "RigLayoutName": "NFM_Thor_Vitya",
+      "Grids": [
+        {
+          "_id": "66040220520edabacbde7240",
+          "_name": "GridView (1)",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "950d831bb1162fbfd84a1e74",
+          "_name": "GridView (2)",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "b8a53c935dc25549d149dc8d",
+          "_name": "GridView (3)",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "577581d2b2c62b1228c36b5a",
+          "_name": "GridView (4)",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "2dc92a8fef12005c1c4d113d",
+          "_name": "GridView (5)",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "cellsH": 2,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "f117f82028e70f1711d4df0e",
+          "_name": "GridView (6)",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "f3275e24e852ba466e00dbc9",
+          "_name": "GridView (7)",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "695752c8e80d9b0b58975b01",
+          "_mergeSlotWithChildren": true,
+          "_name": "Front_plate",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fa76500d62bcd2e024080",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38"
+                ],
+                "Plate": "656f9fa0498d1b7e3e071d98",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "695752cc9c61af8596975b02",
+          "_mergeSlotWithChildren": true,
+          "_name": "Back_plate",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38"
+                ],
+                "Plate": "656f9fa0498d1b7e3e071d98",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "695752ce736b97c38b975b03",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_front",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6572e5221b5bc1185508c24f"
+                ],
+                "Plate": "6572e5221b5bc1185508c24f",
+                "armorColliders": [
+                  "RibcageUp",
+                  "RibcageLow"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "695752d1c094efba40975b04",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_back",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6572e52f73c0eabb700109a0"
+                ],
+                "Plate": "6572e52f73c0eabb700109a0",
+                "armorColliders": [
+                  "SpineDown",
+                  "SpineTop"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "695752d3efb6750319975b05",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_left",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6572e53c73c0eabb700109a4"
+                ],
+                "Plate": "6572e53c73c0eabb700109a4",
+                "armorColliders": [
+                  "LeftSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "695752d5f316cbb72a975b06",
+          "_mergeSlotWithChildren": true,
+          "_name": "soft_armor_right",
+          "_parent": "695751925e767177d0975afe",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6572e54873c0eabb700109a8"
+                ],
+                "Plate": "6572e54873c0eabb700109a8",
+                "armorColliders": [
+                  "RightSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "NFM THOR MCVS Overt plate carrier (Olive Drab)",
+        "shortName": "THOR MCVS-OV",
+        "description": "The THOR MCVS-OV plate carrier is an individual load-bearing and ballistic protection rig designed to be as modular as possible while providing ample protection to the user. Manufactured by NFM Group. Olive Drab version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "traders": {},
+    "fleaPriceRoubles": 36823,
+    "handbookPriceRoubles": 5513,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 50
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_changeWeaponName": false,
+        "_encyclopedia": "695751925e767177d0975afe",
+        "_id": "69575190a4f4315e88975afd",
+        "_items": [
+          {
+            "_id": "6957518b179ad39bbc975afc",
+            "_tpl": "695751925e767177d0975afe",
+            "upd": {
+              "Repairable": {
+                "MaxDurability": 100,
+                "Durability": 100
+              }
+            }
+          },
+          {
+            "_id": "695751998c537dc428975aff",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "slotId": "Front_plate",
+            "parentId": "6957518b179ad39bbc975afc"
+          },
+          {
+            "_id": "6957519ac69fe79a4e975b00",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "slotId": "Back_plate",
+            "parentId": "6957518b179ad39bbc975afc"
+          },
+          {
+            "_id": "6957530673be5027cc975b0a",
+            "_tpl": "6572e5221b5bc1185508c24f",
+            "slotId": "Soft_armor_front",
+            "parentId": "6957518b179ad39bbc975afc"
+          },
+          {
+            "_id": "69575306ab77b28d38975b09",
+            "_tpl": "6572e52f73c0eabb700109a0",
+            "slotId": "Soft_armor_back",
+            "parentId": "6957518b179ad39bbc975afc"
+          },
+          {
+            "_id": "69575305f61bfe3bcb975b08",
+            "_tpl": "6572e53c73c0eabb700109a4",
+            "slotId": "Soft_armor_left",
+            "parentId": "6957518b179ad39bbc975afc"
+          },
+          {
+            "_id": "695753044ec3cc50af975b07",
+            "_tpl": "6572e54873c0eabb700109a8",
+            "slotId": "soft_armor_right",
+            "parentId": "6957518b179ad39bbc975afc"
+          }
+        ],
+        "_name": "NFM THOR MCVS-OV Olive Drab Stock Preset",
+        "_parent": "6957518b179ad39bbc975afc",
+        "_type": "Preset"
+      }
+    ]
+  },
+  "69577b2faab33d9b959d4f9e": {
+    "itemTplToClone": "609e8540d5c319764c2bc2e9",
+    "parentId": "5448e5284bdc2dcb718b4567",
+    "handbookParentId": "5b5f6f8786f77447ed563642",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Bodywear/armoredRigs/NFM_THOR/rig_nfm_thor_mc.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "BackgroundColor": "default",
+      "Weight": 2.01,
+      "Height": 4,
+      "Width": 3,
+      "mousePenalty": -2.5,
+      "speedPenaltyPercent": -3,
+      "weaponErgonomicPenalty": -1,
+      "RigLayoutName": "NFM_Thor_Vitya_MC",
+      "Grids": [
+        {
+          "_id": "76345e30fbb14fae5d4138ae",
+          "_name": "GridView (1)",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "20ace7e155cfada8b0fd6cb3",
+          "_name": "GridView (2)",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "f62b0151ebf25ab7e552ee48",
+          "_name": "GridView (3)",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "e71e6d21621ffff86ff6bdb1",
+          "_name": "GridView (4)",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "fdd37714d8e3f8202e52c856",
+          "_name": "GridView (5)",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "92f5d647f163fdb4db251389",
+          "_name": "GridView (6)",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "cellsH": 3,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "02d25dae735b01c4174ff1a1",
+          "_name": "GridView (7)",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "e00f60ea949469f8907f6993",
+          "_name": "GridView (8)",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "f827ca9c6e924b2bce7c3a3a",
+          "_name": "GridView (9)",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "cellsH": 3,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "69577ba09f8d8e77d39d4fa2",
+          "_mergeSlotWithChildren": true,
+          "_name": "Front_plate",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fa76500d62bcd2e024080",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38"
+                ],
+                "Plate": "656f9fa0498d1b7e3e071d98",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "69577ba341ab5702969d4fa3",
+          "_mergeSlotWithChildren": true,
+          "_name": "Back_plate",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38"
+                ],
+                "Plate": "656f9fa0498d1b7e3e071d98",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "69577ba6f515bf4d369d4fa4",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_front",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6572e5221b5bc1185508c24f"
+                ],
+                "Plate": "6572e5221b5bc1185508c24f",
+                "armorColliders": [
+                  "RibcageUp",
+                  "RibcageLow"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "69577ba83506eb1ece9d4fa5",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_back",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6572e52f73c0eabb700109a0"
+                ],
+                "Plate": "6572e52f73c0eabb700109a0",
+                "armorColliders": [
+                  "SpineDown",
+                  "SpineTop"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "69577baa384546f1f79d4fa6",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_left",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6572e53c73c0eabb700109a4"
+                ],
+                "Plate": "6572e53c73c0eabb700109a4",
+                "armorColliders": [
+                  "LeftSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "69577bad90b75e21369d4fa7",
+          "_mergeSlotWithChildren": true,
+          "_name": "soft_armor_right",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6572e54873c0eabb700109a8"
+                ],
+                "Plate": "6572e54873c0eabb700109a8",
+                "armorColliders": [
+                  "RightSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "69577baf61dd8b60959d4fa8",
+          "_mergeSlotWithChildren": true,
+          "_name": "Groin",
+          "_parent": "69577b2faab33d9b959d4f9e",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "69578fd565218682c87d8628"
+                ],
+                "Plate": "69578fd565218682c87d8628",
+                "armorColliders": [
+                  "Pelvis"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "NFM THOR MCVS Overt plate carrier (MultiCam)",
+        "shortName": "THOR MCVS-OV",
+        "description": "The THOR MCVS-OV plate carrier is an individual load-bearing and ballistic protection rig designed to be as modular as possible while providing ample protection to the user. Manufactured by NFM Group. MultiCam version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "traders": {},
+    "fleaPriceRoubles": 45423,
+    "handbookPriceRoubles": 5913,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 50
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_changeWeaponName": false,
+        "_encyclopedia": "69577b2faab33d9b959d4f9e",
+        "_id": "69577b34b6538ab0699d4f9f",
+        "_items": [
+          {
+            "_id": "69577b238b28b7c0339d4f9c",
+            "_tpl": "69577b2faab33d9b959d4f9e",
+            "upd": {
+              "Repairable": {
+                "MaxDurability": 100,
+                "Durability": 100
+              }
+            }
+          },
+          {
+            "_id": "695751998c537dc428975aff",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "slotId": "Front_plate",
+            "parentId": "69577b238b28b7c0339d4f9c"
+          },
+          {
+            "_id": "69577b22704ded51219d4f9b",
+            "_tpl": "656f9fa0498d1b7e3e071d98",
+            "slotId": "Back_plate",
+            "parentId": "69577b238b28b7c0339d4f9c"
+          },
+          {
+            "_id": "69577b22e75fb015bd9d4f9a",
+            "_tpl": "6572e5221b5bc1185508c24f",
+            "slotId": "Soft_armor_front",
+            "parentId": "69577b238b28b7c0339d4f9c"
+          },
+          {
+            "_id": "69577b2178430738269d4f99",
+            "_tpl": "6572e52f73c0eabb700109a0",
+            "slotId": "Soft_armor_back",
+            "parentId": "69577b238b28b7c0339d4f9c"
+          },
+          {
+            "_id": "69577b215d028abe249d4f98",
+            "_tpl": "6572e53c73c0eabb700109a4",
+            "slotId": "Soft_armor_left",
+            "parentId": "69577b238b28b7c0339d4f9c"
+          },
+          {
+            "_id": "69577b20144ec40e1c9d4f97",
+            "_tpl": "6572e54873c0eabb700109a8",
+            "slotId": "soft_armor_right",
+            "parentId": "69577b238b28b7c0339d4f9c"
+          },
+          {
+            "_id": "69577b1fcffbaa94b79d4f96",
+            "_tpl": "69578fd565218682c87d8628",
+            "slotId": "Groin",
+            "parentId": "69577b238b28b7c0339d4f9c"
+          }
+        ],
+        "_name": "NFM THOR MCVS-OV MultiCam Stock Preset",
+        "_parent": "69577b238b28b7c0339d4f9c",
+        "_type": "Preset"
+      }
+    ]
+  },
+  "6959f5cefa310a108862b798": {
+    "itemTplToClone": "609e8540d5c319764c2bc2e9",
+    "parentId": "5448e5284bdc2dcb718b4567",
+    "handbookParentId": "5b5f6f8786f77447ed563642",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Bodywear/armoredRigs/LV119/rig_lv119_goons.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "BackgroundColor": "default",
+      "Weight": 1.73,
+      "Height": 3,
+      "Width": 3,
+      "mousePenalty": -2,
+      "speedPenaltyPercent": -2,
+      "weaponErgonomicPenalty": -0,
+      "RigLayoutName": "LV119_Goons_Layout",
+      "Grids": [
+        {
+          "_id": "56c14ad47dc1e450ac2ffd63",
+          "_name": "GridView (1)",
+          "_parent": "6959f5cefa310a108862b798",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "35720fd6beb050a342a70891",
+          "_name": "GridView (2)",
+          "_parent": "6959f5cefa310a108862b798",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "2d47efd7f3db7439e47f81a2",
+          "_name": "GridView (3)",
+          "_parent": "6959f5cefa310a108862b798",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "9f98d0284ecb1c28c8b3df25",
+          "_name": "GridView (4)",
+          "_parent": "6959f5cefa310a108862b798",
+          "_props": {
+            "cellsH": 2,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "906e19a51d978b6a4dd8ca7b",
+          "_name": "GridView (5)",
+          "_parent": "6959f5cefa310a108862b798",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "6959f5e79ce9dbca9462b799",
+          "_mergeSlotWithChildren": true,
+          "_name": "Front_plate",
+          "_parent": "6959f5cefa310a108862b798",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fa76500d62bcd2e024080",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38"
+                ],
+                "Plate": "656fae5f7c2d57afe200c0d7",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "6959f5eb0330d9c71d62b79a",
+          "_mergeSlotWithChildren": true,
+          "_name": "Back_plate",
+          "_parent": "6959f5cefa310a108862b798",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "65573fa5655447403702a816",
+                  "64afc71497cf3a403c01ff38"
+                ],
+                "Plate": "656fae5f7c2d57afe200c0d7",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "6959f5eee0b7cf6f1762b79b",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_front",
+          "_parent": "6959f5cefa310a108862b798",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6959f5328aa6eaf6ea62b797"
+                ],
+                "Plate": "6959f5328aa6eaf6ea62b797",
+                "armorColliders": [
+                  "RibcageUp",
+                  "RibcageLow"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "6959f5f1d503c6f3b562b79c",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_back",
+          "_parent": "6959f5cefa310a108862b798",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6959f60089e07cdf6f62b79d"
+                ],
+                "Plate": "6959f60089e07cdf6f62b79d",
+                "armorColliders": [
+                  "SpineDown",
+                  "SpineTop"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Spiritus Systems LV-119 plate carrier (Goons Edition)",
+        "shortName": "LV-119 GE",
+        "description": "A highly customizable modular plate carrier by Spiritus Systems, built for maximum comfort in combat. Goons version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "traders": {},
+    "fleaPriceRoubles": 55926,
+    "handbookPriceRoubles": 8413,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 50
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_changeWeaponName": false,
+        "_encyclopedia": "6959f5cefa310a108862b798",
+        "_id": "6959f61a4eb0a1fa4f62b79e",
+        "_items": [
+          {
+            "_id": "6959f4ea9de4365f2562b791",
+            "_tpl": "6959f5cefa310a108862b798",
+            "upd": {
+              "Repairable": {
+                "MaxDurability": 100,
+                "Durability": 100
+              }
+            }
+          },
+          {
+            "_id": "6959f4f4a527909ad862b793",
+            "_tpl": "656fae5f7c2d57afe200c0d7",
+            "slotId": "Front_plate",
+            "parentId": "6959f4ea9de4365f2562b791"
+          },
+          {
+            "_id": "6959f4f586fc92af9262b794",
+            "_tpl": "656fae5f7c2d57afe200c0d7",
+            "slotId": "Back_plate",
+            "parentId": "6959f4ea9de4365f2562b791"
+          },
+          {
+            "_id": "6959f4f604b76eb49562b795",
+            "_tpl": "6959f5328aa6eaf6ea62b797",
+            "slotId": "Soft_armor_front",
+            "parentId": "6959f4ea9de4365f2562b791"
+          },
+          {
+            "_id": "6959f4f6ccb3f7957862b796",
+            "_tpl": "6959f60089e07cdf6f62b79d",
+            "slotId": "Soft_armor_back",
+            "parentId": "6959f4ea9de4365f2562b791"
+          }
+        ],
+        "_name": "LV-119 Goons Stock Preset",
+        "_parent": "6959f4ea9de4365f2562b791",
+        "_type": "Preset"
+      }
+    ]
+  },
+  "6962818af5c4204e1844033a": {
+    "itemTplToClone": "5b44cd8b86f774503d30cba2",
+    "parentId": "5448e5284bdc2dcb718b4567",
+    "handbookParentId": "5b5f6f8786f77447ed563642",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Bodywear/armoredRigs/rig_iotv_gen4_taps.bundle",
+        "rcid": ""
+      },
+      "mousePenalty": -2,
+      "speedPenaltyPercent": -3,
+      "weaponErgonomicPenalty": -3,
+      "Width": 3,
+      "Height": 3,
+      "ExaminedByDefault": true,
+      "Weight": 5.34,
+      "BackgroundColor": "default",
+      "RigLayoutName": "iotv_gen4_taps",
+      "Grids": [
+        {
+          "_id": "81e2a967de6b1eaef31c00e8",
+          "_name": "GridView (1)",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "eb569e5f6a1637dfcd893d28",
+          "_name": "GridView (2)",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "0dedfce01f5995082d74899e",
+          "_name": "GridView (3)",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "b5e9384cfd28f146ef1f77bb",
+          "_name": "GridView (4)",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "94388affb803d6cadc3ddc31",
+          "_name": "GridView (5)",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "c502544201485eb2b1872527",
+          "_name": "GridView (6)",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "3144185feb74ecd841a06762",
+          "_name": "GridView (7)",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "ad12d8cf2824893dfb2e7088",
+          "_name": "GridView (8)",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "696283ea653857ccb2440345",
+          "_mergeSlotWithChildren": true,
+          "_name": "Front_plate",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041"
+                ],
+                "Plate": "656fa8d700d62bcd2e024084",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "696283ec2df4d61af0440346",
+          "_mergeSlotWithChildren": true,
+          "_name": "Back_plate",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa99800d62bcd2e024088",
+                  "656fa8d700d62bcd2e024084",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041"
+                ],
+                "Plate": "656fa8d700d62bcd2e024084",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "696283ef1727214bef440347",
+          "_mergeSlotWithChildren": true,
+          "_name": "Left_side_plate",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6557458f83942d705f0c4962",
+                  "64afdb577bb3bfe8fe03fd1d"
+                ],
+                "Plate": "6557458f83942d705f0c4962",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_left_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "696283f134e45f4b6a440348",
+          "_mergeSlotWithChildren": true,
+          "_name": "Right_side_plate",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6557458f83942d705f0c4962",
+                  "64afdb577bb3bfe8fe03fd1d"
+                ],
+                "Plate": "6557458f83942d705f0c4962",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SSAPI_side_right_high"
+                ],
+                "bluntDamageReduceFromSoftArmor": true,
+                "locked": false
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": false
+        },
+        {
+          "_id": "696283f59e51e52672440349",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_front",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2adefc786cd9101a5d9"
+                ],
+                "Plate": "6575c2adefc786cd9101a5d9",
+                "armorColliders": [
+                  "RibcageLow",
+                  "RibcageUp"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "696283f7558804262144034a",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_back",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2be52b7f8c76a05ee25"
+                ],
+                "Plate": "6575c2be52b7f8c76a05ee25",
+                "armorColliders": [
+                  "SpineDown",
+                  "SpineTop"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "696283f94490e547cd44034b",
+          "_mergeSlotWithChildren": true,
+          "_name": "Soft_armor_left",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2cd52b7f8c76a05ee29"
+                ],
+                "Plate": "6575c2cd52b7f8c76a05ee29",
+                "armorColliders": [
+                  "LeftSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "696283fbcaf59f26b344034c",
+          "_mergeSlotWithChildren": true,
+          "_name": "soft_armor_right",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2d852b7f8c76a05ee2d"
+                ],
+                "Plate": "6575c2d852b7f8c76a05ee2d",
+                "armorColliders": [
+                  "RightSideChestDown"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        },
+        {
+          "_id": "69628400c0157286e744034d",
+          "_mergeSlotWithChildren": true,
+          "_name": "Collar",
+          "_parent": "6962818af5c4204e1844033a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6575c2e4efc786cd9101a5dd"
+                ],
+                "Plate": "6575c2e4efc786cd9101a5dd",
+                "armorColliders": [
+                  "NeckFront",
+                  "NeckBack"
+                ],
+                "armorPlateColliders": [],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "64479fdf9731c8fadc0642c1",
+          "_required": true
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "IOTV Gen4 TAPS hybrid plate carrier (MultiCam)",
+        "shortName": "Gen4 TAPS",
+        "description": "The Improved Outer Tactical Vest (IOTV) Gen IV is designed to permit maximum freedom of movement required to assume correct firing positions with the agility to execute and maneuver tasks. Optimal design characteristics ensure the best possible weight distribution of both the ballistic body armor system as well as additional load bearing equipment, thus providing enhanced comfort, wear duration, and mobility. Standard U.S. Army setup with TAPS chest rig."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "traders": {},
+    "fleaPriceRoubles": 79572,
+    "handbookPriceRoubles": 5566,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 50
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_changeWeaponName": false,
+        "_encyclopedia": "6962818af5c4204e1844033a",
+        "_id": "6962850e286ce7e95044035d",
+        "_items": [
+          {
+            "_id": "69628383941d34bf8f44033b",
+            "_tpl": "6962818af5c4204e1844033a",
+            "upd": {
+              "Repairable": {
+                "MaxDurability": 100,
+                "Durability": 100
+              }
+            }
+          },
+          {
+            "_id": "6962850cf786e52f7d44035c",
+            "_tpl": "656fa8d700d62bcd2e024084",
+            "slotId": "Front_plate",
+            "parentId": "69628383941d34bf8f44033b"
+          },
+          {
+            "_id": "6962850b907fecaa5844035b",
+            "_tpl": "656fa8d700d62bcd2e024084",
+            "slotId": "Back_plate",
+            "parentId": "69628383941d34bf8f44033b"
+          },
+          {
+            "_id": "6962850a5d745e1f1f44035a",
+            "_tpl": "6557458f83942d705f0c4962",
+            "slotId": "Left_side_plate",
+            "parentId": "69628383941d34bf8f44033b"
+          },
+          {
+            "_id": "6962850ac1f2e78a89440359",
+            "_tpl": "6557458f83942d705f0c4962",
+            "slotId": "Right_side_plate",
+            "parentId": "69628383941d34bf8f44033b"
+          },
+          {
+            "_id": "6962850857f35a063f440358",
+            "_tpl": "6575c2adefc786cd9101a5d9",
+            "slotId": "Soft_armor_front",
+            "parentId": "69628383941d34bf8f44033b"
+          },
+          {
+            "_id": "696285075aa7cd50ea440357",
+            "_tpl": "6575c2be52b7f8c76a05ee25",
+            "slotId": "Soft_armor_back",
+            "parentId": "69628383941d34bf8f44033b"
+          },
+          {
+            "_id": "6962850784abe98cee440356",
+            "_tpl": "6575c2cd52b7f8c76a05ee29",
+            "slotId": "Soft_armor_left",
+            "parentId": "69628383941d34bf8f44033b"
+          },
+          {
+            "_id": "69628506754aa57a5d440355",
+            "_tpl": "6575c2d852b7f8c76a05ee2d",
+            "slotId": "soft_armor_right",
+            "parentId": "69628383941d34bf8f44033b"
+          },
+          {
+            "_id": "69628505182a6e55c9440354",
+            "_tpl": "6575c2e4efc786cd9101a5dd",
+            "slotId": "Collar",
+            "parentId": "69628383941d34bf8f44033b"
+          }
+        ],
+        "_name": "IOTV Gen.4 TAPS Stock Preset",
+        "_parent": "69628383941d34bf8f44033b",
+        "_type": "Preset"
+      }
+    ]
+  },
+  "69749476189c0d08d9a28f1d": {
+    "itemTplToClone": "5c0e746986f7741453628fe5",
+    "parentId": "5448e5284bdc2dcb718b4567",
+    "handbookParentId": "5b5f6f8786f77447ed563642",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Bodywear/armoredRigs/TV110/rig_tv110_omon_blk.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": false,
+      "CanSellOnRagfair": false,
+      "Weight": 2.98,
+      "Height": 3,
+      "Width": 3
+    },
+    "locales": {
+      "en": {
+        "name": "WARTECH TV-110 plate carrier (OMON)",
+        "shortName": "TV-110",
+        "description": "The LBS TV-110 plate carrier equipped with a set of pouches. Manufactured by WARTECH. OMON special police version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "traders": {},
+    "fleaPriceRoubles": 33958,
+    "handbookPriceRoubles": 2452,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_changeWeaponName": false,
+        "_encyclopedia": "69749476189c0d08d9a28f1d",
+        "_id": "697494656353af5ceda28f1b",
+        "_items": [
+          {
+            "_id": "69749459f13a6fb494a28f1a",
+            "_tpl": "69749476189c0d08d9a28f1d",
+            "upd": {
+              "Repairable": {
+                "MaxDurability": 100,
+                "Durability": 100
+              }
+            }
+          },
+          {
+            "_id": "6974944a2f0f3c3cfca28f17",
+            "_tpl": "656fa0fb498d1b7e3e071d9c",
+            "slotId": "Front_plate",
+            "parentId": "69749459f13a6fb494a28f1a"
+          },
+          {
+            "_id": "6974944921f29497bfa28f16",
+            "_tpl": "656fa0fb498d1b7e3e071d9c",
+            "slotId": "Back_plate",
+            "parentId": "69749459f13a6fb494a28f1a"
+          },
+          {
+            "_id": "6974944beda015297fa28f18",
+            "_tpl": "6570df294cc0d2ab1e05ed74",
+            "slotId": "Soft_armor_front",
+            "parentId": "69749459f13a6fb494a28f1a"
+          },
+          {
+            "_id": "69749455dba93685c5a28f19",
+            "_tpl": "6570df9c615f54368b04fca9",
+            "slotId": "Soft_armor_back",
+            "parentId": "69749459f13a6fb494a28f1a"
+          }
+        ],
+        "_name": "Vest TV110 OMON Stock Preset",
+        "_parent": "69749459f13a6fb494a28f1a",
+        "_type": "Preset"
+      }
+    ]
+  },
+  "69786ec0c5d74f55c1c91ceb": {
+    "itemTplToClone": "5c0e746986f7741453628fe5",
+    "parentId": "5448e5284bdc2dcb718b4567",
+    "handbookParentId": "5b5f6f8786f77447ed563642",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Bodywear/armoredRigs/JPC/rig_crye_jpc_coyote.bundle",
+        "rcid": ""
+      },
+      "RigLayoutName": "wtt_crye_jpc",
+      "Grids": [
+        {
+          "_id": "4e1c48beff8e679b25c7ef10",
+          "_name": "GridView (1)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "9cd055e740d8614d603fac85",
+          "_name": "GridView (2)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "b28a54d9210fcf88f44e56b6",
+          "_name": "GridView (3)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "5ef082f69bfa6c992f782c59",
+          "_name": "GridView (4)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "7ed4c04945ae0d9526a721d9",
+          "_name": "GridView (5)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "fb4a5f20e3d8223d93ecd183",
+          "_name": "GridView (6)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "14ac328217abd4a151e5c2f7",
+          "_name": "GridView (7)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "5448f3ac4bdc2dce718b4569"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "b28b7b8fa0eb3bcb72267f14",
+          "_name": "GridView (8)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 1,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "5448f3ac4bdc2dce718b4569"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "74cbe7e7bd29d8c275394d4e",
+          "_name": "GridView (9)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 2,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "de9bb6505bac7ab552f0e018",
+          "_name": "GridView (10)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        },
+        {
+          "_id": "36304002237a3d3ed3af239f",
+          "_name": "GridView (11)",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "cellsH": 1,
+            "cellsV": 2,
+            "filters": [
+              {
+                "ExcludedFilter": [
+                  "5448bf274bdc2dfc2f8b456a"
+                ],
+                "Filter": [
+                  "54009119af1c881c07000029"
+                ]
+              }
+            ],
+            "isSortingTable": false,
+            "maxCount": 0,
+            "maxWeight": 0,
+            "minCount": 0
+          },
+          "_proto": "55d329c24bdc2d892f8b4567"
+        }
+      ],
+      "RarityPvE": "Rare",
+      "RepairCost": 108,
+      "ExaminedByDefault": false,
+      "CanSellOnRagfair": false,
+      "Weight": 1.73,
+      "Height": 3,
+      "Width": 3,
+      "BlocksArmorVest": true,
+      "SearchSound": "looting_body_extended",
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "BluntThroughput": 0.35,
+      "MetascoreGroup": "Utility",
+      "armorClass": 0,
+      "armorZone": [],
+      "mousePenalty": 0,
+      "speedPenaltyPercent": -0.5,
+      "weaponErgonomicPenalty": -0.5,
+      "Slots": [
+        {
+          "_name": "Front_plate",
+          "_id": "69786ec27f239c99a5c91cec",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "6943c85be2f21398e70378cc"
+                ],
+                "Plate": "655746010177119f4a097ff7",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_chest"
+                ],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        },
+        {
+          "_name": "Back_plate",
+          "_id": "69786ec6b2fc1724fbc91ced",
+          "_parent": "69786ec0c5d74f55c1c91ceb",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "656f9d5900d62bcd2e02407c",
+                  "656fa8d700d62bcd2e024084",
+                  "656fa99800d62bcd2e024088",
+                  "656fae5f7c2d57afe200c0d7",
+                  "656faf0ca0dce000a2020f77",
+                  "656fa0fb498d1b7e3e071d9c",
+                  "656fafe3498d1b7e3e071da4",
+                  "656fa76500d62bcd2e024080",
+                  "656fa25e94b480b8a500c0e0",
+                  "656fa61e94b480b8a500c0e8",
+                  "656fad8c498d1b7e3e071da0",
+                  "656fb21fa0dce000a2020f7c",
+                  "656fac30c6baea13cd07e10c",
+                  "656fb0bd7c2d57afe200c0dc",
+                  "656f9fa0498d1b7e3e071d98",
+                  "656fa53d94b480b8a500c0e4",
+                  "655746010177119f4a097ff7",
+                  "64afdcb83efdfea28601d041",
+                  "6943c85be2f21398e70378cc"
+                ],
+                "Plate": "655746010177119f4a097ff7",
+                "armorColliders": [],
+                "armorPlateColliders": [
+                  "Plate_Granit_SAPI_back"
+                ],
+                "bluntDamageReduceFromSoftArmor": false,
+                "locked": false
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Crye Precision JPC plate carrier (Coyote Brown)",
+        "shortName": "JPC",
+        "description": "The widely beloved Jumpable Plate Carrier (JPC) was designed to maximize operator mobility by reducing weight and bulk. Its modular system allows for personalized loadouts and quick gear adjustments depending on the mission. Manufactured by Crye Precision. Coyote Brown version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "traders": {},
+    "fleaPriceRoubles": 126000,
+    "handbookPriceRoubles": 110526,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [],
+    "addWeaponPreset": true,
+    "weaponPresets": [
+      {
+        "_changeWeaponName": false,
+        "_encyclopedia": "69786ec0c5d74f55c1c91ceb",
+        "_id": "69786ddc460fc5185fc91ce9",
+        "_items": [
+          {
+            "_id": "69786dc10d0db6c9a1c91ce4",
+            "_tpl": "69786ec0c5d74f55c1c91ceb",
+            "upd": {
+              "Repairable": {
+                "MaxDurability": 100,
+                "Durability": 100
+              }
+            }
+          },
+          {
+            "_id": "69786dcaffbfe317b2c91ce5",
+            "_tpl": "655746010177119f4a097ff7",
+            "slotId": "Front_plate",
+            "parentId": "69786dc10d0db6c9a1c91ce4"
+          },
+          {
+            "_id": "69786dcb92cee2d3e3c91ce6",
+            "_tpl": "655746010177119f4a097ff7",
+            "slotId": "Back_plate",
+            "parentId": "69786dc10d0db6c9a1c91ce4"
+          }
+        ],
+        "_name": "Vest JPC Coyote Stock Preset",
+        "_parent": "69786dc10d0db6c9a1c91ce4",
+        "_type": "Preset"
+      }
+    ]
+  }      
+}

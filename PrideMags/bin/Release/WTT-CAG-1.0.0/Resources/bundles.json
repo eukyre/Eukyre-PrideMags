@@ -1,0 +1,952 @@
+{
+  "manifest": [
+    {
+      "key": "Clothing/Uppers/NPC_UNTAR_PANTERA/untar_pol_top.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Lowers/NPC_UNTAR_PANTERA/untar_pol_bottom.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/am95/helmet_am95.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/airframe_custom/helmet_airframe_c.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/airframe_custom/helmet_airframe_c_fde.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/airframe_custom/helmet_airframe_c_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/b826/helmet_b826.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ate_hhv_helmet/helmet_hhv_common.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ate_hhv_helmet/helmet_hhv_tan.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/ate_hhv_helmet/helmet_hhv_common.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ate_hhv_helmet/helmet_hhv_wraith.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/ate_hhv_helmet/helmet_hhv_common.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Attachments/ms2000_helmet.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/content/items/spec/item_spec_irbeacon/item_spec_irbeacon.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/OPS_MGS_TTsKO/ttsko_bear_ops_main.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/OPS_MGS_TTsKO/ttsko_bear_ops_hands.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/mayflowerHybrid/mayflower_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/mayflowerHybrid/mayflower_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/unarmoredRigs/mayflowerHybrid/mayflower_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/mich_2000/mich2000_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/mich_2000/mich2000_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/mich_2000/mich2000_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/mich_2000/mich2000_fde.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/mich_2000/mich2000_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/mich_2000/mich2000_spray.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/mich_2000/mich2000_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_un/item_equipment_helmet_un.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/mich_2000/mich2000_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_olive.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_woodland.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_winter.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_ttsko.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_choc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_dcu.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_goggles.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_pmg.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_xm44.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_msa.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/DCS/arig_dcs_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/DCS/arig_dcs_assault.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/armoredRigs/DCS/arig_dcs_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/DCS/arig_dcs_assault_od.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/armoredRigs/DCS/arig_dcs_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/DCS/arig_dcs_full_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/armoredRigs/DCS/arig_dcs_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/DCS/arig_dcs_full_atacs.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/armoredRigs/DCS/arig_dcs_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/DCS/arig_dcs_full_odg.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/armoredRigs/DCS/arig_dcs_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/DCS/arig_dcs_full_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/armoredRigs/DCS/arig_dcs_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/batlskin_cobra/helmet_batlskin_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/batlskin_cobra/helmet_batlskin_mtp.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/batlskin_cobra/helmet_batlskin_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/batlskin_cobra/helmet_batlskin_snowdrift.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/batlskin_cobra/helmet_batlskin_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_pmk4.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_pmk4wht.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_m45.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/galvion_caiman/helmet_caiman_ball_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/galvion_caiman/helmet_caiman_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/galvion_caiman/helmet_caiman_ball_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/galvion_caiman/helmet_caiman_fde.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/galvion_caiman/helmet_caiman_ball_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/galvion_caiman/helmet_caiman_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/galvion_caiman/helmet_caiman_ball_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/BEAR_TELNIK_TUCKED/telnik_blue_tucked.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_atacs.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_coyote.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_mctropic.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/Bergan/backpack_bergan_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/Bergan/backpack_bergan_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Bodywear/backpacks/Bergan/backpack_bergan_shared.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/Bergan/backpack_bergan_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Bodywear/backpacks/Bergan/backpack_bergan_shared.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/Bergan/backpack_bergan_mcalp.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Bodywear/backpacks/Bergan/backpack_bergan_shared.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/eyewear/oakley_holbrook/holbrook_glass_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/eyewear/oakley_holbrook/holbrook_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/eyewear/oakley_holbrook/holbrook_glass_shared.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/eyewear/oakley_holbrook/holbrook_prpl.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/eyewear/oakley_holbrook/holbrook_glass_shared.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/LV119/ss_lv119_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/LV119/rig_lv119_goons.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Bodywear/armoredRigs/LV119/ss_lv119_shared.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/BEAR_CONTRACTOR/contractor_tshirt_lousy.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ihps/helmet_ihps_tan.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ihps/helmet_ihps_cover_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/helmets/ihps/ihps_shared.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/TV110/rig_tv110_omon_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/mods/magazines/mag_ak_izhmash_ak103_std_762x39_30.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Lowers/Gorka/trousers_gorka_norm.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/spiritus_34a/rig_spiritus_34a_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/spiritus_34a/rig_spiritus_34a_od.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Bodywear/unarmoredRigs/spiritus_34a/rig_spiritus_34a_mc.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/rig_6b46_emr.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/rig_poyas_a.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_hafm_kii_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_tan.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_mcalp.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_odrab.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_mcblk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_desert_night.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_aor2.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/NFM_THOR/rig_nfm_thor_od.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/NFM_THOR/rig_nfm_thor_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Misc/armorPlates/plate_dfndr_iiia.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/helmet_protec_blk.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/rig_iotv_gen4_taps.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/content/characters/character/vest/materials/item_equipment_armor_iotv_texture.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/VKPO_EMR/top_ruaf_vkpo_emr.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/characters/character/prefabs/top_bear_fsbfastresponse.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/VKPO_EMR/top_ruaf_vkpo_emr_skin.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/hands/hands_bear_fsbfastresponse.bundle",
+        "assets/content/characters/character/prefabs/top_bear_fsbfastresponse.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/nvgs/nvg_actinblack_dtnvg.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/JPC/rig_crye_jpc_coyote.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/equipment/rig_mbss/item_equipment_rig_mbss.bundle",
+        "assets/content/items/mods/magazines/mag_stanag_hk_416_steel_maritime_556x45_30.bundle",
+        "assets/content/items/mods/magazines/mag_stanag_troy_battlemag_556x45_30.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_partizan.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+        "assets/content/characters/character/prefabs/top_bear_fsbfastresponse.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+        "assets/content/characters/character/prefabs/top_bear_fsbfastresponse.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/USEC_GRYPHON/hands_usec_gryphon_partizan.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+        "assets/content/hands/bear/hands_bear_turtleneck_black.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/USEC_GRYPHON/hands_usec_gryphon_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+        "assets/content/hands/bear/hands_bear_turtleneck_black.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/bodyArmor/cqc_rhino/armor_all_cqc_rhino_dpm.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/equipment/rig_custom_osprey_defence/item_equipment_rig_custom_osprey_defence.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/bodyArmor/cqc_rhino/armor_all_cqc_rhino_mtp.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/equipment/rig_custom_osprey_defence/item_equipment_rig_custom_osprey_defence.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/gas_mask_m50_textures.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/gas_mask_m50_green.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/masks/gas_mask_m50_textures.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/gas_mask_m50_black.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/masks/gas_mask_m50_textures.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/helmet_ops_core_fast_sfhc_black.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle",
+        "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_black.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/helmet_ops_core_fast_sfhc_tan.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle",
+        "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_tan.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/helmet_ops_core_fast_sfhc_mc.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle",
+        "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_tan.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/gear_ops_core_stepin_visor.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/gear_ops_core_fast_mandible.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps",
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle"
+      ]
+    }
+  ]
+}

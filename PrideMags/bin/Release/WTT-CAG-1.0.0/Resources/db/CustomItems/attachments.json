@@ -1,0 +1,1079 @@
+{
+  "6897d6a13858711f63d149c3": {
+    "itemTplToClone": "5991b51486f77447b112d44f",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Attachments/ms2000_helmet.bundle",
+        "rcid": ""
+      },
+      "Height": 1,
+      "Width": 1,
+      "Unlootable": false,
+      "BackgroundColor": "blue"
+    },
+    "locales": {
+      "en": {
+        "name": "MS2000 Helmet-mounted Marker",
+        "shortName": "MS2000H",
+        "description": "A strobe marker light that is used during nighttime operations. It emits signals in the IR region which are visible through NVGs. Uses a special filter when operating in the IR mode. If the filter is removed, it appears as a bright flash in the visible spectrum. In the extended mode operates with a blue flash."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "fleaPriceRoubles": 15177,
+    "handbookPriceRoubles": 11923,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": []
+  },
+  "689a1818a272a33734640f2c": {
+    "itemTplToClone": "5c0e66e2d174af02a96252f4",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_woodland.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "CanSellOnRagfair": true,
+      "Height": 1,
+      "Width": 1,
+      "ItemSound": "item_cloth_generic",
+      "Unlootable": false,
+      "CanPutIntoDuringTheRaid": false,
+      "Indestructibility": 0,
+      "ArmorType": "None",
+      "BluntThroughput": 1,
+      "armorClass": 0,
+      "armorColliders": [],
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "Durability": 100,
+      "RicochetParams": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "weaponErgonomicPenalty": 0,
+      "Slots": [
+        {
+          "_name": "mod_equipment_000",
+          "_id": "689a1bdf85259905984682c4",
+          "_parent": "689a1818a272a33734640f2c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "689a1afb3f27bba7333ec8c8"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_mergeSlotWithChildren": true,
+          "_proto": "64479fdf9731c8fadc0642c1"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "PASGT helmet cover (Woodland)",
+        "shortName": "PASGT",
+        "description": "A fabric camouflage cover tailored for the PASGT combat helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. Woodland version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6930973fc00b2b15fc61797f": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2112,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "689a1a005d2915b23e564474": {
+    "itemTplToClone": "689a1818a272a33734640f2c",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_winter.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "PASGT helmet cover (Winter)",
+        "shortName": "PASGT",
+        "description": "A fabric camouflage cover tailored for the PASGT combat helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. Winter Whiteout version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6930973fc00b2b15fc617980": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2112,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "689a1a2ff797960777c1300c": {
+    "itemTplToClone": "689a1818a272a33734640f2c",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_ttsko.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "PASGT helmet cover (TTsKO)",
+        "shortName": "PASGT",
+        "description": "A fabric camouflage cover tailored for the PASGT combat helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. Soviet Three-Color (TTsKO) version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6930973fc00b2b15fc617981": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2112,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "689a1a614ddad2e5404cd6b5": {
+    "itemTplToClone": "689a1818a272a33734640f2c",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_mc.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "PASGT helmet cover (MC)",
+        "shortName": "PASGT",
+        "description": "A fabric camouflage cover tailored for the PASGT combat helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. Multicam Match version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6930973fc00b2b15fc617982": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2112,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "689a1adc7835fd833d4add38": {
+    "itemTplToClone": "689a1818a272a33734640f2c",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_choc.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "PASGT helmet cover (DBDU)",
+        "shortName": "PASGT",
+        "description": "A fabric camouflage cover tailored for the PASGT combat helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. Desert Battle Dress Uniform, or \"Chocolate Chip\" version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6930973fc00b2b15fc617983": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2112,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "689a53f63e27d4fed009a294": {
+    "itemTplToClone": "689a1818a272a33734640f2c",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_dcu.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "PASGT helmet cover (DCU)",
+        "shortName": "PASGT",
+        "description": "A fabric camouflage cover tailored for the PASGT combat helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. Desert Camouflage Uniform, or US Three-Color version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6930973fc00b2b15fc617984": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2112,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "689a1afb3f27bba7333ec8c8": {
+    "itemTplToClone": "689a1818a272a33734640f2c",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_goggles.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.12,
+      "Width": 2,
+      "ArmorMaterial": "UHMWPE",
+      "armorClass": 0
+    },
+    "locales": {
+      "en": {
+        "name": "PASGT ESS profile helmet-mounted goggles",
+        "shortName": "ESS",
+        "description": "A Pair of ESS Profile tactical goggles for mounting on the PASGT helmet."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6930973fc00b2b15fc617985": {
+          "barterSettings": {
+            "loyalLevel": 2,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 500,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6952e2acf69d4f7575c90345": {
+    "itemTplToClone": "5c0e66e2d174af02a96252f4",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/ihps/helmet_ihps_cover_mc.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "CanSellOnRagfair": true,
+      "Height": 1,
+      "Width": 1,
+      "ItemSound": "item_cloth_generic",
+      "Unlootable": false,
+      "CanPutIntoDuringTheRaid": false,
+      "Indestructibility": 0,
+      "ArmorType": "None",
+      "BluntThroughput": 1,
+      "armorClass": 0,
+      "armorColliders": [],
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "Durability": 100,
+      "RicochetParams": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "weaponErgonomicPenalty": 0,
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "IHPS helmet cover (MultiCam)",
+        "shortName": "IHPS",
+        "description": "A fabric camouflage cover tailored for the Ceradyne IHPS combat helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. MultiCam version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6952e55ac789bb8d2ec9034c": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 3390,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "695572c471cdc428e9d8e2a6": {
+    "itemTplToClone": "5c0e66e2d174af02a96252f4",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_mc.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.01,
+      "CanSellOnRagfair": true,
+      "Height": 1,
+      "Width": 1,
+      "ItemSound": "item_cloth_generic",
+      "Unlootable": false,
+      "CanPutIntoDuringTheRaid": false,
+      "Indestructibility": 0,
+      "ArmorType": "None",
+      "BluntThroughput": 1,
+      "armorClass": 0,
+      "armorColliders": [],
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "Durability": 100,
+      "RicochetParams": {
+        "x": 0,
+        "y": 0,
+        "z": 1
+      },
+      "weaponErgonomicPenalty": 0,
+      "Slots": []
+    },
+    "locales": {
+      "en": {
+        "name": "FAST XP helmet cover (MultiCam)",
+        "shortName": "FAST XP",
+        "description": "A fabric camouflage cover tailored for the Ops-Core FAST XP high cut helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. MultiCam version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6955730889003c4e23d8e2aa": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2109,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "695572ff13710213b5d8e2a8": {
+    "itemTplToClone": "695572c471cdc428e9d8e2a6",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_mcalp.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "FAST XP helmet cover (MultiCam Alpine)",
+        "shortName": "FAST XP",
+        "description": "A fabric camouflage cover tailored for the Ops-Core FAST XP high cut helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. MultiCam Alpine version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "69557306cb2adcbbc6d8e2a9": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2109,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6955a797ea9f2f0f0bc5ccb2": {
+    "itemTplToClone": "695572c471cdc428e9d8e2a6",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_mcblk.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "FAST XP helmet cover (MultiCam Black)",
+        "shortName": "FAST XP",
+        "description": "A fabric camouflage cover tailored for the Ops-Core FAST XP high cut helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. MultiCam Black version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6955a795059a7c9decc5ccb1": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2109,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6955a7fee96a66f2b6c5ccb3": {
+    "itemTplToClone": "695572c471cdc428e9d8e2a6",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_aor2.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "FAST XP helmet cover (AOR2)",
+        "shortName": "FAST XP",
+        "description": "A fabric camouflage cover tailored for the Ops-Core FAST XP high cut helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. AOR2 version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6955a7ffd61677addfc5ccb4": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2109,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6955a83da2a2fb80a8c5ccb5": {
+    "itemTplToClone": "695572c471cdc428e9d8e2a6",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_desert_night.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "FAST XP helmet cover (DNC)",
+        "shortName": "FAST XP",
+        "description": "A fabric camouflage cover tailored for the Ops-Core FAST XP high cut helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. Desert Night version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6955a83f134a1452ddc5ccb6": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2109,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "6955a85cf6e2edacacc5ccb8": {
+    "itemTplToClone": "695572c471cdc428e9d8e2a6",
+    "parentId": "55818b224bdc2dde698b456f",
+    "handbookParentId": "5b5f755f86f77447ec5d770e",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_odrab.bundle",
+        "rcid": ""
+      }
+    },
+    "locales": {
+      "en": {
+        "name": "FAST XP helmet cover (Olive Drab)",
+        "shortName": "FAST XP",
+        "description": "A fabric camouflage cover tailored for the Ops-Core FAST XP high cut helmet used to help break up the helmet’s outline and reduce glare, offering a slight edge in concealment. Olive Drab version."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": true,
+    "fleaPriceRoubles": 3011,
+    "handbookPriceRoubles": 500,
+    "addtoStaticLootContainers": true,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": [],
+    "traders": {
+      "RAGMAN": {
+        "6955a85a3173c785d2c5ccb7": {
+          "barterSettings": {
+            "loyalLevel": 4,
+            "unlimitedCount": true,
+            "stackObjectsCount": 10
+          },
+          "barters": [
+            {
+              "count": 2109,
+              "_tpl": "MONEY_ROUBLES"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "697e361f1c1def3c45411c73": {
+    "itemTplToClone": "5a16badafcdbcb001865f72d",
+    "parentId": "57bef4c42459772e8d35a53b",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/opscore_sfhc/gear_ops_core_fast_mandible.bundle",
+        "rcid": ""
+      },
+      "Name": "gear_ops_core_fast_mandible",
+      "ConflictingItems": [
+        "5645bcc04bdc2d363b8b4572",
+        "5aa2ba71e5b5b000137b758f",
+        "5a16b9fffcdbcb0176308b34",
+        "66b5f69ea7f72d197e70bcdb",
+        "66b5f6a28ca68c6461709ed8",
+        "628e4e576d783146b124c64d",
+        "66b5f693acff495a294927e3",
+        "66b5f6985891c84aab75ca76",
+        "5b432b965acfc47a8774094e",
+        "66b5f68de98be930d701c00e",
+        "6033fa48ffd42c541047f728",
+        "5c165d832e2216398b5a7e36",
+        "5e4d34ca86f774264f758330",
+        "5f60cd6cf2bcbb675b00dac6",
+        "657089638db3adca1009f4ca",
+        "67a4b71ad3228756b6088ee2",
+        "67a5c5b6dfdf568c9009af66",
+        "67a5c5df782ce4655104db14",
+        "67a5c5f37f52620c5b05b4d6",
+        "67a5c6068fcd9fb73f0752cf",
+        "67a5c61c7f52620c5b05b4d8",
+        "67a5c657782ce4655104db16",
+        "6570aead4d84f81fd002a033",
+        "5a398b75c4a282000a51a266",
+        "5a398ab9c4a282000c5a9842"
+      ],
+      "Height": 2,
+      "Width": 2,
+      "BlindnessProtection": 0,
+      "BlocksEarpiece": false,
+      "BlocksEyewear": false,
+      "BlocksFaceCover": false,
+      "BlocksHeadwear": false,
+      "BluntThroughput": 0.198,
+      "ArmorMaterial": "Aramid",
+      "ArmorType": "Light",
+      "MaxDurability": 35,
+      "Durability": 35,
+      "RicochetParams": {
+        "x": 0.9,
+        "y": 0.4,
+        "z": 70
+      },
+      "armorClass": "2",
+      "armorColliders": [
+        "Ears",
+        "Jaw",
+        "HeadCommon"
+      ],
+      "armorPlateColliders": [],
+      "mousePenalty": -1,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": 0,
+      "Weight": 0.4
+    },
+    "locales": {
+      "en": {
+        "name": "Ops-Core Force-on-Force Mandible",
+        "shortName": "FOF Mand.",
+        "description": "The Force-on-Force mandible provides protection for the mouth, nose, ear and neck areas with flexible armor which allows for the operator to still obtain a solid cheeck weld on their weapon."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "fleaPriceRoubles": 55669,
+    "handbookPriceRoubles": 34624,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": []
+  },
+  "697e37feb6af1bab60411c74": {
+    "itemTplToClone": "5a16badafcdbcb001865f72d",
+    "parentId": "57bef4c42459772e8d35a53b",
+    "handbookParentId": "5b5f704686f77447ec5d76d7",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "Headwear/helmets/opscore_sfhc/gear_ops_core_stepin_visor.bundle",
+        "rcid": ""
+      },
+      "Name": "gear_ops_core_stepin_visor",
+      "ConflictingItems": [
+        "5a16b672fcdbcb001912fa83",
+        "5a16b7e1fcdbcb00165aa6c9",
+        "5a398b75c4a282000a51a266",
+        "5a398ab9c4a282000c5a9842"
+      ],
+      "FaceShieldComponent": true,
+      "FaceShieldMask": "NoMask",
+      "HasHinge": false,
+      "CanSellOnRagfair": true,
+      "Height": 1,
+      "Width": 2,
+      "BlindnessProtection": 0.25,
+      "BlocksEarpiece": false,
+      "BlocksEyewear": true,
+      "BlocksFaceCover": false,
+      "BlocksHeadwear": false,
+      "BluntThroughput": 0.15,
+      "ArmorMaterial": "Glass",
+      "MaterialType": "GlassVisor",
+      "ArmorType": "Light",
+      "MaxDurability": 15,
+      "Durability": 15,
+      "RicochetParams": {
+        "x": 0.7,
+        "y": 0.3,
+        "z": 55
+      },
+      "armorClass": "2",
+      "armorColliders": [
+        "Eyes"
+      ],
+      "armorPlateColliders": [],
+      "mousePenalty": 0,
+      "speedPenaltyPercent": 0,
+      "weaponErgonomicPenalty": -2,
+      "Weight": 0.4
+    },
+    "locales": {
+      "en": {
+        "name": "Ops-Core STEP-IN Visor",
+        "shortName": "STEP-IN",
+        "description": "The STEP-IN Visor system is a low-profile protective visor, designed with unique geometry that allows it to sit comfortably behind NVGs, while also providing high-performing vision protection."
+      }
+    },
+    "addtoInventorySlots": [],
+    "addtoModSlots": false,
+    "modSlot": [],
+    "addtoTraders": false,
+    "fleaPriceRoubles": 56683,
+    "handbookPriceRoubles": 22222,
+    "addtoStaticLootContainers": false,
+    "staticLootContainers": [
+      {
+        "containerName": "LOOTCONTAINER_AIRDROP_WEAPON_CRATE",
+        "probability": 7
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_4X4",
+        "probability": 6
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_5X2",
+        "probability": 5
+      },
+      {
+        "containerName": "LOOTCONTAINER_WEAPON_BOX_6X3",
+        "probability": 1
+      }
+    ],
+    "addWeaponPreset": false,
+    "weaponPresets": []
+  }
+}

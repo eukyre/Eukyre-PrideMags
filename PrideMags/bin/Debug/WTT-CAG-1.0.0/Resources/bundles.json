@@ -1,0 +1,968 @@
+{
+  "manifest": [
+    {
+      "key": "assets/content/characters/character/prefabs/pants_usec_cryeac.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/characters/character/prefabs/tshirt_usec_cryeac.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/hands/usec/usec_hands_skin.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/facecover_boss_blackknight/item_equipment_facecover_boss_blackknight.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/equipment/helmet_un/item_equipment_helmet_un.bundle",
+      "dependencyKeys": [
+        "mich2000_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Attachments/ms2000_helmet.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Bodywear/armoredRigs/JPC/rig_crye_jpc_coyote.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/magazines/mag_stanag_troy_battlemag_556x45_30.bundle",
+        "assets/content/items/mods/magazines/mag_stanag_hk_416_steel_maritime_556x45_30.bundle",
+        "shaders",
+        "assets/content/items/equipment/rig_mbss/item_equipment_rig_mbss.bundle",
+        "assets/systems/effects/particlesystems/effects.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/LV120/item_equipment_spiritus_lv120_goons.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/magazines/mag_stanag_troy_battlemag_556x45_30.bundle",
+        "assets/content/items/equipment/armor_ss_precision_boss_big_pipe/item_equipment_rig_boss_big_pipe.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/content/items/equipment/rig_jpc_first_gen_mil_spec_v1/item_equipment_rig_jpc_first_gen_mil_spec_v1.bundle",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/NFM_THOR/rig_nfm_thor_mc.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/NFM_THOR/rig_nfm_thor_od.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/PERUN-6/vest_velmet_perun6_sof_mawka.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/usable_items/item_bottle/client_assets.bundle",
+        "assets/content/items/mods/magazines/mag_ak_izhmash_ak103_std_762x39_30.bundle",
+        "shaders",
+        "assets/content/items/mods/flashlights/flashlight_armytek_predator_pro_v3_xhp35_hi.bundle",
+        "assets/content/items/mods/magazines/mag_ak_magpul_pmag_30_ak_akm_gen_m3_762x39_30_mesh",
+        "assets/content/items/equipment/rig_mbss/item_equipment_rig_mbss.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/rig_6b46_emr.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/rig_iotv_gen4_taps.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/armoredRigs/TV110/rig_tv110_omon_blk.bundle",
+      "dependencyKeys": [
+        "assets/content/items/mods/magazines/mag_ak_izhmash_ak103_std_762x39_30.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/arcteryx_leaf30/bag_arcteryx_assault_30l_blk.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "Bodywear/backpacks/arcteryx_leaf30/bag_arcteryx_assault_30l_mc.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/arcteryx_leaf30/bag_arcteryx_assault_30l_mc.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/Bergan/backpack_bergan_blk.bundle",
+      "dependencyKeys": [
+        "bergan_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/Bergan/backpack_bergan_mc.bundle",
+      "dependencyKeys": [
+        "bergan_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/Bergan/backpack_bergan_mcalp.bundle",
+      "dependencyKeys": [
+        "bergan_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/Bergan/backpack_bergan_shared.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Bodywear/backpacks/has_gunbag/backpack_gunpack_blk.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/backpacks/has_gunbag/backpack_gunpack_tan.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "Bodywear/backpacks/has_gunbag/backpack_gunpack_blk.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/bodyArmor/armor_vest_trexarms_ac1_mc.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/bodyArmor/cqc_rhino/armor_all_cqc_rhino_dpm.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/rig_custom_osprey_defence/item_equipment_rig_custom_osprey_defence.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/bodyArmor/cqc_rhino/armor_all_cqc_rhino_mtp.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/rig_custom_osprey_defence/item_equipment_rig_custom_osprey_defence.bundle",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/bodyArmor/siege-r/item_equipment_firstspear_siege-r_breacher.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/bodyArmor/siege-r/item_equipment_firstspear_siege-r_slick.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "Bodywear/bodyArmor/siege-r/item_equipment_firstspear_siege-r_breacher.bundle"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_atacs.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "rig_platatac_pk_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_coyote.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "rig_platatac_pk_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_mctropic.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "rig_platatac_pk_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/platatacPeacekeeper/rig_platatac_shared.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/rig_poyas_a.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/smersh/item_equipment_rig_smersh_newgen.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/spiritus_34a/rig_spiritus_34a_mc.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Bodywear/unarmoredRigs/spiritus_34a/rig_spiritus_34a_od.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/bear_leaf/hands_bear_leaf_gen1_fleck.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "Clothing/Uppers/bear_leaf/top_bear_leaf_gen1_fleck.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/hands_usec_std.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/OPS_MGS_TTsKO/ttsko_bear_ops_hands.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/USEC_GRYPHON/hands_usec_gryphon_mc.bundle",
+      "dependencyKeys": [
+        "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+        "shaders",
+        "cubemaps",
+        "assets/content/hands/bear/hands_bear_turtleneck_black.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/USEC_GRYPHON/hands_usec_gryphon_partizan.bundle",
+      "dependencyKeys": [
+        "assets/content/hands/bear/hands_bear_turtleneck_black.bundle",
+        "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Clothing/Hands/VKPO_EMR/top_ruaf_vkpo_emr_skin.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Lowers/Gorka/trousers_gorka_norm.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Lowers/lower_usec_std.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Lowers/NPC_UNTAR_PANTERA/untar_pol_bottom.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/BEAR_CONTRACTOR/contractor_tshirt_lousy.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/bear_leaf/top_bear_leaf_gen1_fleck.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/BEAR_TELNIK_TUCKED/telnik_blue_tucked.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/NPC_UNTAR_PANTERA/untar_pol_top.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/OPS_MGS_TTsKO/ttsko_bear_ops_main.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/upper_usec_std.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_mc.bundle",
+      "dependencyKeys": [
+        "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+        "shaders",
+        "cubemaps",
+        "assets/content/characters/character/prefabs/top_bear_fsbfastresponse.bundle"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_partizan.bundle",
+      "dependencyKeys": [
+        "assets/content/characters/character/prefabs/top_bear_fsbfastresponse.bundle",
+        "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Clothing/Uppers/USEC_GRYPHON/top_usec_gryphon_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Clothing/Uppers/VKPO_EMR/top_ruaf_vkpo_emr.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "assets/content/characters/character/prefabs/top_bear_fsbfastresponse.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/eyewear/oakley_holbrook/holbrook_blk.bundle",
+      "dependencyKeys": [
+        "holbrook_glass_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/eyewear/oakley_holbrook/holbrook_glass_shared.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Headwear/eyewear/oakley_holbrook/holbrook_prpl.bundle",
+      "dependencyKeys": [
+        "holbrook_glass_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/6b27/helmet_6b27_emr.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "assets/content/items/equipment/helmet_6b47/item_equipment_helmet_6b47.bundle",
+        "Headwear/helmets/6b27/helmet_6b27_shared_textures.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/6b27/helmet_6b27_flora.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "assets/content/items/equipment/helmet_6b47/item_equipment_helmet_6b47.bundle",
+        "Headwear/helmets/6b27/helmet_6b27_shared_textures.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/6b27/helmet_6b27_shared_textures.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/6b7-1m/cover_6b7-1m_emr.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/6b7-1m/cover_tape_6b7_blue.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "Headwear/helmets/6b7-1m/cover_tape_6b7_orange.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/6b7-1m/cover_tape_6b7_green.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "Headwear/helmets/6b7-1m/cover_tape_6b7_orange.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/6b7-1m/cover_tape_6b7_orange.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/6b7-1m/cover_tape_6b7_yellow.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "Headwear/helmets/6b7-1m/cover_tape_6b7_orange.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/6b7-1m/helmet_6b7-1m.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "assets/content/items/equipment/helmet_6b47/item_equipment_helmet_6b47.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/am95/helmet_am95.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ate_hhv_helmet/helmet_hhv_common.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Headwear/helmets/ate_hhv_helmet/helmet_hhv_tan.bundle",
+      "dependencyKeys": [
+        "helmet_ate_hhv_common",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ate_hhv_helmet/helmet_hhv_wraith.bundle",
+      "dependencyKeys": [
+        "helmet_ate_hhv_common",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/b826/helmet_b826.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/batlskin_cobra/batlskin_cover_shared.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Headwear/helmets/batlskin_cobra/helmet_batlskin_cobra_tan.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/batlskin_cobra/helmet_batlskin_cover_mcb.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/batlskin_cobra/batlskin_cover_shared.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/batlskin_cobra/helmet_batlskin_cover_mtp.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/batlskin_cobra/batlskin_cover_shared.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/batlskin_cobra/helmet_batlskin_cover_nfp.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/batlskin_cobra/batlskin_cover_shared.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/f1000h/helmet_ulbrichts_f1000h_ranger_green.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/galvion_caiman/caiman_shared.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Headwear/helmets/galvion_caiman/helmet_caiman_ballistic_black.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_galvion_caiman/item_equipment_helmet_galvion_caiman.bundle",
+        "Headwear/helmets/galvion_caiman/caiman_shared.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/galvion_caiman/helmet_caiman_ballistic_odg.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/galvion_caiman/caiman_shared.bundle",
+        "shaders",
+        "cubemaps",
+        "assets/content/items/equipment/helmet_galvion_caiman/item_equipment_helmet_galvion_caiman.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/galvion_caiman/helmet_caiman_bump_grey.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/galvion_caiman/caiman_shared.bundle",
+        "assets/content/items/equipment/helmet_galvion_caiman/item_equipment_helmet_galvion_caiman.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/galvion_viperp2/helmet_galvion_viper_p2_black.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "assets/content/items/equipment/helmet_galvion_caiman/item_equipment_helmet_galvion_caiman.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/galvion_viperp2/helmet_galvion_viper_p2_tan.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "Headwear/helmets/galvion_viperp2/helmet_galvion_viper_p2_black.bundle",
+        "assets/content/items/equipment/helmet_galvion_caiman/item_equipment_helmet_galvion_caiman.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ibh/helmet_ilc_dover_ibh_black.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ihps/helmet_ihps_cover_mc.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/ihps/helmet_ihps_tan.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/mich_2000/mich2000_blk.bundle",
+      "dependencyKeys": [
+        "mich2000_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/mich_2000/mich2000_fde.bundle",
+      "dependencyKeys": [
+        "mich2000_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/mich_2000/mich2000_shared.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Headwear/helmets/mich_2000/mich2000_spray.bundle",
+      "dependencyKeys": [
+        "mich2000_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/helmet_ops_core_fast_sfhc_black.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle",
+        "shaders",
+        "cubemaps",
+        "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_black.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/helmet_ops_core_fast_sfhc_mc.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle",
+        "shaders",
+        "Headwear/helmets/opscore_sfhc/helmet_ops_core_fast_sfhc_tan.bundle",
+        "cubemaps",
+        "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_tan.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/helmet_ops_core_fast_sfhc_tan.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/opscore_sfhc/helmet_fast_sfhc_textures.bundle",
+        "shaders",
+        "cubemaps",
+        "assets/content/items/equipment/helmet_opscore_fast/item_equipment_helmet_opscore_fast_tan.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/mask_ops_core_ballistic_mandible_tan.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_sfhc/mount_visor_ops_core_stepin.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/fast_xp_untar.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_blk.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_aor2.bundle",
+      "dependencyKeys": [
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_desert_night.bundle",
+      "dependencyKeys": [
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_mc.bundle",
+      "dependencyKeys": [
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_mcalp.bundle",
+      "dependencyKeys": [
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_mcblk.bundle",
+      "dependencyKeys": [
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_cover_odrab.bundle",
+      "dependencyKeys": [
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_mc.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_shared.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Headwear/helmets/opscore_xp/helmet_fast_xp_tan.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "fast_xp_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_blk.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "helmet_pasgt_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_choc.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "helmet_pasgt_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_dcu.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "helmet_pasgt_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_goggles.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "helmet_pasgt_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_mc.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "helmet_pasgt_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_ttsko.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "helmet_pasgt_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_winter.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "helmet_pasgt_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_cover_woodland.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "helmet_pasgt_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_olive.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "helmet_pasgt_shared",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/pasgt_bk3/helmet_pasgt_shared.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Headwear/helmets/tc500/helmet_msa_gallet_tc500_blk.bundle",
+      "dependencyKeys": [
+        "assets/content/items/equipment/helmet_tc800/item_equipment_helmet_tc800.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/tor-2/cover_tor_2_atacs_fg.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/tor-2/cover_tor_2_black.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/tor-2/cover_tor_2_black.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/tor-2/cover_tor_2_coyote_tan.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/tor-2/cover_tor_2_black.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/tor-2/cover_tor_2_emr.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/tor-2/cover_tor_2_black.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/tor-2/cover_tor_2_emr_winter.bundle",
+      "dependencyKeys": [
+        "Headwear/helmets/tor-2/cover_tor_2_black.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/tor-2/item_equipment_helmet_tor_2.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/helmets/tor-2/item_equipment_helmet_tor_2_black.bundle",
+      "dependencyKeys": [
+        "shaders",
+        "Headwear/helmets/tor-2/item_equipment_helmet_tor_2.bundle"
+      ]
+    },
+    {
+      "key": "Headwear/masks/gas_mask_m50_black.bundle",
+      "dependencyKeys": [
+        "Headwear/masks/gas_mask_m50_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/masks/gas_mask_m50_green.bundle",
+      "dependencyKeys": [
+        "Headwear/masks/gas_mask_m50_textures.bundle",
+        "shaders",
+        "cubemaps"
+      ]
+    },
+    {
+      "key": "Headwear/masks/gas_mask_m50_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_msa.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_pmg.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_pmk4.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_gasmask_pmk4wht.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/masks/mask_hafm_kii_blk.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "Headwear/nvgs/nvg_actinblack_dtnvg.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "assets/commonassets/physics/physicsmaterials.bundle"
+      ]
+    },
+    {
+      "key": "Misc/armorPlates/plate_dfndr_iiia.bundle",
+      "dependencyKeys": [
+        "shaders"
+      ]
+    }
+  ]
+}
